@@ -1,0 +1,7 @@
+{
+  "name": "A-Neuro-Network",
+  "description": "A secure, safe chat and community platform for neurodivergent individuals to connect, share experiences, and find support in a moderated environment.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
